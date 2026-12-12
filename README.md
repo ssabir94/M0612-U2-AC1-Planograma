@@ -1,6 +1,6 @@
 # Planograma Studio
 
-[Obrir la demo a GitHub Pages](https://ssabir94.github.io/M0612-U2-AC1-Planograma/) · [Consultar la guia en PDF](./Gu%C3%ADa%20-%20M0612-U2-AC1.pdf)
+[Obrir la demo a GitHub Pages](https://ssabir94.github.io/M0612-U2-AC1-Planograma/) · [Consultar la guia en PDF](./Guia%20-%20M0612-U2-AC1.pdf)
 
 Editor visual per planificar la distribució de productes en una prestatgeria. Pràctica M0612 · U2-AC1 de Desenvolupament Web en Entorn Client.
 
